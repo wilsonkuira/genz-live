@@ -1,0 +1,8 @@
+[
+  { "name": "Heart", "iconUrl": "/assets/gifts/heart.png", "priceUSD": 0.5, "animationRef": "heart" },
+  { "name": "Fire", "iconUrl": "/assets/gifts/fire.png", "priceUSD": 1, "animationRef": "fire" },
+  { "name": "Diamond", "iconUrl": "/assets/gifts/diamond.png", "priceUSD": 5, "animationRef": "diamond" }
+]
+
+
+

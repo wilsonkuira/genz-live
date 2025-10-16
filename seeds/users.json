@@ -1,0 +1,7 @@
+[
+  { "email": "wilsonwaigwa@gmail.com", "password": "password123", "displayName": "Admin", "country": "KE", "isStreamer": true },
+  { "email": "viewer@example.com", "password": "password123", "displayName": "Viewer", "country": "US" }
+]
+
+
+
