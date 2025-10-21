@@ -23,6 +23,8 @@ import paymentRoutes from './routes/payments.js';
 import walletRoutes from './routes/wallet.js';
 import adminRoutes from './routes/admin.js';
 import uploadRoutes from './routes/uploads.js';
+import notificationRoutes from './routes/notifications.js';
+import legalRoutes from './routes/legal.js';
 
 // ✅ Socket setup
 import { authSocketMiddleware } from './sockets/middleware.js';
@@ -69,6 +71,8 @@ app.use('/api/payments', paymentRoutes);
 app.use('/api', walletRoutes);
 app.use('/api/admin', adminRoutes);
 app.use('/api/uploads', uploadRoutes);
+app.use('/api/notifications', notificationRoutes);
+app.use('/api/legal', legalRoutes);
 
 // ✅ Health check
 app.get('/api/health', (req, res) => {
