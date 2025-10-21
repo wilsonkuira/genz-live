@@ -3,7 +3,6 @@ import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
 import User from '../models/User.js';
 import crypto from 'crypto';
-import bcrypt from 'bcryptjs';
 import nodemailer from 'nodemailer';
 
 const router = express.Router();
